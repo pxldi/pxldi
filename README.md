@@ -1,4 +1,4 @@
-Tools for coding agents, apps for Android and the Linux desktop, and a homelab that is mostly YAML.
+Tools for agents, apps for Android and the Linux desktop, and a homelab that is mostly YAML.
 
 <table>
 <tbody>
@@ -7,13 +7,13 @@ Tools for coding agents, apps for Android and the Linux desktop, and a homelab t
 <br>
 <a href="https://github.com/pxldi/larp"><img src="assets/larp.svg" width="64" height="64" alt="LARP icon"></a><br>
 <a href="https://github.com/pxldi/larp"><b>LARP</b></a><br>
-Coding-agent sessions that keep running, side by side, next to your boards and pipelines.<br><br>
+Agent sessions that keep running, side by side, next to your boards and pipelines.<br><br>
 </td>
 <td align="center" valign="top" width="50%">
 <br>
 <a href="https://github.com/pxldi/quest"><img src="assets/quest.svg" width="64" height="64" alt="QUEST icon"></a><br>
 <a href="https://github.com/pxldi/quest"><b>QUEST</b></a><br>
-A small kanban board for people and their coding agents, with MCP.<br><br>
+A small kanban board for people and their agents, with MCP.<br><br>
 </td>
 </tr>
 </tbody>
