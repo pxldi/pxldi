@@ -1,4 +1,4 @@
-I build tools for working with coding agents, Android apps and Linux desktop apps. I self-host everything I use on a NixOS and Kubernetes homelab, and I take photos.
+I build tools for working with coding agents, and I make Android apps and Linux desktop apps. I self-host everything I use on a NixOS and Kubernetes homelab, and I take photos.
 
 <table>
 <tbody>
