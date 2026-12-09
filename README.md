@@ -1,4 +1,4 @@
-Tools for agents, apps for Android and the Linux desktop, and a homelab that is mostly YAML.
+Tools for agents, apps for Android and Linux, and a homelab that is mostly YAML.
 
 <table>
 <tbody>
@@ -23,7 +23,7 @@ A small kanban board for people and their agents, with MCP.<br><br>
 <br>
 <a href="https://github.com/pxldi/prism"><img src="assets/prism.svg" width="64" height="64" alt="prism icon"></a><br>
 <a href="https://github.com/pxldi/prism"><b>prism</b></a><br>
-A Subsonic music player for the Linux desktop, in Qt Quick and Rust.<br><br>
+A Subsonic music player for Linux, in Qt Quick and Rust.<br><br>
 </td>
 <td align="center" valign="top" width="50%">
 <br>
@@ -35,9 +35,8 @@ A Material 3 calendar for Android, offline or with any CalDAV server.<br><br>
 </tbody>
 </table>
 
-Smaller projects:
+More:
 
 - [snacky](https://github.com/pxldi/snacky): a protein and calorie log that a chat assistant fills in over MCP.
 - [aurral-discord-presence](https://github.com/pxldi/aurral-discord-presence): a Discord "Listening to" status from what an Aurral account is playing.
-
-Homelab: [rechenzentrum](https://github.com/pxldi/rechenzentrum), a single-node NixOS and K3s cluster deployed with Flux.
+- [rechenzentrum](https://github.com/pxldi/rechenzentrum): my homelab, a single-node NixOS and K3s cluster deployed with Flux.
