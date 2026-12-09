@@ -1,4 +1,4 @@
-I build tools for working with coding agents, and I make Android apps and Linux desktop apps. I self-host everything I use on a NixOS and Kubernetes homelab, and I take photos.
+Tools for coding agents, apps for Android and the Linux desktop, and a homelab that is mostly YAML.
 
 <table>
 <tbody>
@@ -26,16 +26,6 @@ A small kanban board for people and their coding agents, with MCP.<br><br>
 A Subsonic music player for the Linux desktop, in Qt Quick and Rust.<br><br>
 </td>
 <td align="center" valign="top" width="50%">
-<br>
-<a href="https://github.com/pxldi/keepwell"><img src="assets/keepwell.png" width="64" height="64" alt="Keepwell icon"></a><br>
-<a href="https://github.com/pxldi/keepwell"><b>Keepwell</b></a><br>
-A habit game for Android where your days build a village and your village goes to war.<br><br>
-</td>
-</tr>
-</tbody>
-<tbody>
-<tr>
-<td align="center" valign="top" colspan="2">
 <br>
 <a href="https://github.com/pxldi/foscal"><img src="assets/foscal.png" width="64" height="64" alt="Foscal icon"></a><br>
 <a href="https://github.com/pxldi/foscal"><b>Foscal</b></a><br>
